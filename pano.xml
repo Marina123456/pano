@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1" apprev="18043" appversion="6.1.11">
+  <panorama id="node1">
+    <input levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" overlap="1" leveltilesize="510" width="1920" height="1920" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" width="1920" height="1920"/>
+      <level preload="0" predecode="0" width="960" height="960"/>
+      <level preload="1" predecode="1" width="480" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovstereographic="270" tilt="90" fov="120" scaletofit="1" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="Главная экспозиция" datetime="2026:04:14 18:04:14" info="" latitude="" customnodeid="" description="" source="" tags="готово склеено" nodeid="node1"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label enabled="1" backgroundalpha="1" borderalpha="1" wordwrap="1" bordercolor="0x000000" backgroundcolor="0xffffff" textcolor="0x000000" background="1" border="1" width="180" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot skinid="ht_node" target="" tilt="-14.27" title="Ягры" id="Point01" url="{node7}" pan="-356.09" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.38" title="" id="Point02" url="images/Dqiuu8LQLh0dnhY9_uh9_2UI2m4h57XRt-UCBTgFk3TA1cpxTVqtYEuoGfmASH_EoA2y97fkLM9rvKvD725omL06.jpg" pan="-141.3" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.48" title="" id="Point03" url="images/9fMbFsGw5G_6geYfxrsWpmV29Sj-gVUU3CNbN3AMsKDqQucrRIV_SNTdPdRpbhfaY8bIPuDuMxCJb213mzvJV_-r.jpg" pan="-113.88" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.39" title="" id="Point04" url="images/FZGq-dSJDkrvvMFKObK5g1WLXlfVXwoC_M0zzAC5fvJwvE_469iAFgbdUtQOvFt0Gv8HUX2vN59I0g5net-EQrww.jpg" pan="-129.62" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.65" title="" id="Point05" url="images/vbrsZDs1QiTOMs_KflLnBKTjztqZ_rhf1J-bROzkdB3WlkyfPADIfiwjmOhWU3_Wr7bhEkzyqqYgRoE4G9bFABwy.jpg" pan="-92.76" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.42" title="" id="Point06" url="images/rR9krdxQWWqKL4LZyiU7rmtGeBzrEWeHhGCgJ3ml0uG_0yMydBiY1rT55jqP68VpyHdJx_pqmFHeFUKog49YgjQS.jpg" pan="-71.57" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.21" title="" id="Point07" url="images/QKVAmYjRu2iBILvGBfwHMMUTX7UBwDOr7sXazBmegU86jkCbFnaJrYpkZhdiTdtymEvl-cZ79GvX9p-H_Srd1ZUp.jpg" pan="-55.72" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="0.34" title="" id="Point08" url="images/fxpBLVlCA_IFMQVTQUvztJ6KNjDZ-88wlSdJ3tJIxQMnRW9ioYOM8c_9-A_eJ_HjvUnXjrbCPIRCDAqWmvGVoZ3w.jpg" pan="-42.31" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.96" title="" id="Point09" url="images/G661meP-Vi48PpdNNYsEiCC25UeZyikfzhh5jJtoQ22kS_Mqp4EPliwnQEAr-z0r-tXVSY60e5YkB4OSof8KH8fq.jpg" pan="-254.32" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.92" title="" id="Point10" url="images/DJMaLDITiLDYhFwkgx5sI6hfRKd7-ZDP8Vc7WvohYvj_B-6VwRJsNdMYzQegywvN-zCGlTaHEeDuJP1potlUISGz.jpg" pan="-267.69" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.29" title="" id="Point11" url="images/q-hzlVhth5mW_LJP50gGkvWuVozL55voJIY7byHFrfKsdgzkQpActUWCUWADidqhXgBhDImaPzYhTf7V9Qpluk_H.jpg" pan="-242.22" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.11" title="" id="Point12" url="images/EVDoANzTiHtFOh8XpU8--cByF7J_7R7SWLGFHrzz_ztciswnsAES-ZrrygAt0VZ4Z4Sr3uanuyRNol2aKnIDM0Kq.jpg" pan="-316.68" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-2.15" title="" id="Point13" url="images/gY9weGeE7ectVhQSAof3TE-EeeKzKlzmbIBcDg4ZK1lBnR05fL6b4Eysl26aZFkhQL3pMDVY-qPvoAFWwB2tJh7a.jpg" pan="-344.79" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.47" title="" id="Point14" url="images/QLpyaoZsGAR7LS8sv7u2xJEV3pUZljmKwXEB6AJcZqE-SLduWAYI0N14ebPfceCGP8E7Yex-HCzR6iesGkSMq0Ef.jpg" pan="-5.48" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.36" title="" id="Point15" url="images/OOwjQJAgQzqZP-dy4JX7msHr8VXuruwKm3xdUxo9H93mX6RLLkVRAi6R-GeRNDABquWBtBHkn0WSwLRWSvLJfZ-9 (1).jpg" pan="-12.73" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-10.98" title="" id="Point16" url="images/IMG_2629.JPG" pan="-9.22" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-10.27" title="" id="Point17" url="images/IMG_2630.JPG" pan="-18.71" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.41" title="" id="Point18" url="images/6ROjY4pUW9DIQ8GvKscnJ2y_Xn82wgNrUv1eTooyaWznbXJe22V4O6OHE-XvAqI0OSqlbVzFgrpsxrWTNwJJamwt.jpg" pan="-27.4" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.05" title="" id="Point19" url="images/IMG_2626.JPG" pan="-19.44" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.09" title="" id="Point20" url="images/Msm5BEVLPlmkFAMN2hOjF7yKbMHeoob6jmhXMmCXIPP7L02-_fF1ZgFVtMmGpAkYss-2C0BkJZbAU5-tGJ6PRvWV.jpg" pan="-24.39" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-23.38" title="" id="Point21" url="images/IMG_2640.JPG" pan="-164.54" description=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" type="crossdissolve" blendtime="1" zoomout="0" softedge="0" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="20" zoomfov="20" zoomafterinfov="90" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" speedwheel="1" lockedmouse="0" contextfullscreen="1" lockedkeyboard="0" rubberband="0" dblclickfullscreen="0" contextprojections="0" sensitivity="8" hideabout="0" invertcontrol="1" simulatemass="1" invertwheel="0" lockedwheel="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" overlap="1" leveltilesize="510" width="1920" height="1920" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" width="1920" height="1920"/>
+      <level preload="0" predecode="0" width="960" height="960"/>
+      <level preload="1" predecode="1" width="480" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovstereographic="270" tilt="90" fov="120" scaletofit="1" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="Ягры" datetime="2026:04:14 18:15:59" info="" latitude="" customnodeid="" description="" source="" tags="готово склеено" nodeid="node7"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label enabled="1" backgroundalpha="1" borderalpha="1" wordwrap="1" bordercolor="0x000000" backgroundcolor="0xffffff" textcolor="0x000000" background="1" border="1" width="180" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot skinid="ht_node" target="" tilt="-29.47" title="" id="Point01" url="{node1}" pan="-143.13" description=""/>
+      <hotspot skinid="ht_node" target="" tilt="-36.74" title="Архангельск" id="Point02" url="{node2}" pan="-6.28" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-8.38" title="" id="Point03" url="images/poGdhywrgDo7N3teGhXfcb1KXcj3860TYz_bLkm3PSF-zEVKFdEPWgG175K0sTL19Bb8Nh-dbOLKjuf8_Eldxa9S.jpg" pan="-57.63" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1" title="" id="Point04" url="images/kpKsNvxNmH8ubxkXkimUUR7hYxHh61VDtGmmHLmbBhI-KYxNrAHm0ce8CgIRZPJcnkoDPWdSBjCTIjC7m5xNsRW2.jpg" pan="-65.44" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-10.34" title="" id="Point05" url="images/XN_59HEfw54TlfoIokXpoYMbj3zVs2-9Kmof8sbjtF4apWjLppN2gisjgne2Ta6xe6_aRtygun6yj6KjjAtP4Cg-.jpg" pan="-76" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.66" title="" id="Point06" url="images/NitW56k4pxaeKoGVBIXTjsvBYLwJbKKQuA2yEs9WEK22_7oODTu7lw5gyx6LgvyrAXlpAog_COXIaSSe3Mmffu6-.jpg" pan="-75.87" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.37" title="" id="Point07" url="images/AtlkbfDTaGYqr9EFgWWQ2Nsc9MRfPIB_qj3iB_43iiWHA_idszpuyXgnuhjuPoPCKUgXfGHnS6t09TjDroXVBxlJ.jpg" pan="-96.33" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.22" title="" id="Point08" url="images/m10J5aZNbsRrUg5d-6UHBY8WLaQSGNY0xG54DHIRh9lJPQfFYxmUAL6idOlf4xOlxO7HeurAUiZAjuF7F8sCxjZx.jpg" pan="-106.26" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-9.95" title="" id="Point09" url="images/Oo_sM_fm15_03-nV-hGDn44-G1HtYPow6CMcZEaHeRafbA-U7ek1TWDuGgMRoj24B8Q7JPlZa4B4u0cnEmWv8NYk.jpg" pan="-96.62" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-9.9" title="" id="Point10" url="images/HeLZQkCr2Q5vyxogry4i5rrPdLvwQ1CCEzQKvnj9ny1ZlQkuPj-UZungERevqGj2wi10U4bGeAVHKyvlUN7462S5.jpg" pan="-86.05" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-9.68" title="" id="Point11" url="images/xHazn8Nbgmp_kvnk5uQ8UssUQMMDknNzo-lkszEhj_pC7OTfC_jQbMno4ef2tzaNe9ce9tWaBhJnneT9BaQoJ28W.jpg" pan="-106.55" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.3" title="" id="Point12" url="images/w7XvcFZoGSJ4P31Ecys1Qss2w1F1ZKBWLeqzVwma8l8MZZCjQg6XeqjtjddIVVz3S_yvck0A_GlaQvJeWB1lYdpN.jpg" pan="-86.34" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.05" title="" id="Point13" url="images/afh98YFxtG-4Hzv8uY2_IqFbMDHFs8CNB6BFQKfcF0h4pIyyfAhm6zGapxy_4rrofLcD0nTrODjkZu76HH0qvrll.jpg" pan="-180.04" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="5.33" title="" id="Point14" url="images/Oqiu38mlcKMC_Pp7pIScMGwjulHnaB4q9zZI4_KL_sbGnrZmBfTZuQ2U18zNMUQVd_JM4hs3HbpOgXEByHfeDs54.jpg" pan="-179.83" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-14.47" title="" id="Point15" url="images/PV8oGfEVy6D8UrM8G5XA4pINeRhHNH_n1WO_cYDQv2jqP5DBvbJHYyCTitpNHfhAPhP90XKVw0hNOX-AEYgevhLG.jpg" pan="-179.69" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.25" title="" id="Point16" url="images/wfCuEPfk-xWzZtvKI9O-38Gk9rdh8AsCqNQAimjgmf8iZq9aMp9NlbbSyvQ1WMJLA8Q3KeXXwK2uerGfwj7HKN5L.jpg" pan="-220.29" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.65" title="" id="Point17" url="images/eRBpC0REamjdRzr4yRY26luedxPngpKO5xlpAR_6fB4U1kel1GjfR5MfL6aZNK_Huq8WkEm23hH_ZoFJ_Kt7tN9L.jpg" pan="-208.66" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.24" title="" id="Point19" url="images/xE74mWrRji1AgPi1jOl9cf-j7ixe3VGpxqb5nJtI1BCw7EOM50ltrymRRvowPy20oAuV9Y7_LVKoZ0_yZ2DUnuXf.jpg" pan="-57.02" description=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" type="crossdissolve" blendtime="1" zoomout="0" softedge="0" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="20" zoomfov="20" zoomafterinfov="90" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" speedwheel="1" lockedmouse="0" contextfullscreen="1" lockedkeyboard="0" rubberband="0" dblclickfullscreen="0" contextprojections="0" sensitivity="8" hideabout="0" invertcontrol="1" simulatemass="1" invertwheel="0" lockedwheel="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" overlap="1" leveltilesize="510" width="1920" height="1920" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" width="1920" height="1920"/>
+      <level preload="0" predecode="0" width="960" height="960"/>
+      <level preload="1" predecode="1" width="480" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovstereographic="270" tilt="90" fov="120" scaletofit="1" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="Архангельск" datetime="2026:04:14 18:09:59" info="" latitude="" customnodeid="" description="" source="" tags="готово склеено" nodeid="node2"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label enabled="1" backgroundalpha="1" borderalpha="1" wordwrap="1" bordercolor="0x000000" backgroundcolor="0xffffff" textcolor="0x000000" background="1" border="1" width="180" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot skinid="ht_node" target="" tilt="-37.06" title="Ягры" id="Point01" url="{node7}" pan="-349.43" description=""/>
+      <hotspot skinid="ht_node" target="" tilt="-27.45" title="Куртяево" id="Point02" url="{node6}" pan="-60.06" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.79" title="" id="Point03" url="images/PVqi5u8Z7cYsRg-MC_h4qA3drMGlE6m5MPDfZCaEAKPmtJCAplFP-Lzzr13c-Lh2p_O7OG96X09LPmCoqEusEyAL.jpg" pan="-157.56" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.76" title="" id="Point04" url="images/pmJMXlAtyA7kwP1Z9qvwQYtfbZKkpbXbQREFg9S-ItoqpXMlSZr61mdDHuPmULR_867260X6DkdBl33puGTmUh-O.jpg" pan="-262.06" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-4.51" title="" id="Point05" url="images/4qSgXXVR3Bg6WOtjynNuESnc1gVBgsO0oGZMoeSLm-AcI28eisNewG9OiaXQYAf38WLvCfJkI2BBnun3PhfzHOaT.jpg" pan="-286.55" description=""/>
+      <hotspot skinid="ht_image" target="_blank" tilt="-6.95" title="Солтанова Лилия " id="Point06" url="images/jq7qcTlUs_-6z-6wdKKRbUhvcvzbLrUgVlcWmUrWoanZZso2i8Pral-RNs0F64azyKmGBdZ9eZxa77v-ssapF0Dw.jpg" pan="-240.58" description="&quot;Корабли. Лист 1&quot;&#xa;бум., акв.&#xa; 2016"/>
+      <hotspot skinid="ht_image" target="" tilt="-7.45" title="" id="Point07" url="images/veKqPuQIH_cj0dCgRA1NdBEg25rzKkn00VqXCskv_23ds1W2HlOKO5BEaNyzIam5vuXk56B9tF5Ua0Sw9olRI8mW.jpg" pan="-311.72" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-4.54" title="" id="Point08" url="images/eAyGylOzxeN6k4EuVPHu1MVhSWynsENrAnLUfmWAcIaDKBzpB6DdyBpdE4O-laPgX1oh_crxa_ACzeX-R6w0VyQg.jpg" pan="-174.98" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-0.52" title="" id="Point09" url="images/CQokf1t0K2GmK8_AHVKqNvyVArMv3vhGdlS2xOmw83PQtoJVYJ2yTUl1SaikRh4BLbjL7R1aRk2ppcG3LCIfoHxn.jpg" pan="-113.98" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="17.73" title="" id="Point10" url="images/Ek4LCjTU9FHvBs1E74DDxLCZJJXCYovyLC0yeGJf2mI8st845CQD4rLXwhUxeK3wbNeg-dFGhlJezUhEuOcnepFh.jpg" pan="-123.19" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="1.41" title="" id="Point11" url="images/I1aKX-QW0FD0jHe3Tb-phyUCsd2-E8R3UwHd9W-ALoCpaQHI_oomsCwsYCHnco_FcM1sWRFIjr9-V8cCLrTneBo0.jpg" pan="-137.56" description=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" type="crossdissolve" blendtime="1" zoomout="0" softedge="0" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="20" zoomfov="20" zoomafterinfov="90" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" speedwheel="1" lockedmouse="0" contextfullscreen="1" lockedkeyboard="0" rubberband="0" dblclickfullscreen="0" contextprojections="0" sensitivity="8" hideabout="0" invertcontrol="1" simulatemass="1" invertwheel="0" lockedwheel="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" overlap="1" leveltilesize="510" width="1920" height="1920" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" width="1920" height="1920"/>
+      <level preload="0" predecode="0" width="960" height="960"/>
+      <level preload="1" predecode="1" width="480" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovstereographic="270" tilt="90" fov="120" scaletofit="1" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="Куртяево" datetime="2026:04:14 18:13:32" info="" latitude="" customnodeid="" description="" source="" tags="готово склеено" nodeid="node6"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label enabled="1" backgroundalpha="1" borderalpha="1" wordwrap="1" bordercolor="0x000000" backgroundcolor="0xffffff" textcolor="0x000000" background="1" border="1" width="180" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot skinid="ht_node" target="" tilt="-34.43" title="Архангельск" id="Point01" url="{node2}" pan="-221.82" description=""/>
+      <hotspot skinid="ht_node" target="" tilt="-19.15" title="Малые Карелы" id="Point02" url="{node5}" pan="-165.32" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.93" title="" id="Point03" url="images/kGpjXV2u38tV3C6U9eixaCgXQi6bhk9byLniPzpAEqtuWA7ARemXVwZyk-ABUB_znwEAFOVTQp6dx5v402TGQsGi.jpg" pan="-291.51" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-3.45" title="" id="Point04" url="images/m5e8t0jjnIe9bBFFVH86Vc3L-XaIpXm2WqfnVabJ7xZDKGM5URKxKutBc55zqyaqOffeTAV16nU2Fv7Gpj0QqQVJ.jpg" pan="-306.77" description=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" type="crossdissolve" blendtime="1" zoomout="0" softedge="0" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="20" zoomfov="20" zoomafterinfov="90" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" speedwheel="1" lockedmouse="0" contextfullscreen="1" lockedkeyboard="0" rubberband="0" dblclickfullscreen="0" contextprojections="0" sensitivity="8" hideabout="0" invertcontrol="1" simulatemass="1" invertwheel="0" lockedwheel="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input levelingroll="0" levelbias="0.400" levelbiashidpi="1.000" levelingpitch="0" overlap="1" leveltilesize="510" width="1920" height="1920" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg">
+      <level preload="0" predecode="0" width="1920" height="1920"/>
+      <level preload="0" predecode="0" width="960" height="960"/>
+      <level preload="1" predecode="1" width="480" height="480"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="100" projection="4" pan="0"/>
+      <flyin tilt="-90" fov="170" projection="9" pan="0"/>
+      <min tilt="-90" fovpixel="2" pan="0"/>
+      <max fovstereographic="270" tilt="90" fov="120" scaletofit="1" fovfisheye="360" pan="360"/>
+    </view>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="Малые Карелы" datetime="2026:04:14 18:12:32" info="" latitude="" customnodeid="" description="" source="" tags="готово склеено" nodeid="node5"/>
+    <hotspots wordwrap="1" width="180" height="20">
+      <label enabled="1" backgroundalpha="1" borderalpha="1" wordwrap="1" bordercolor="0x000000" backgroundcolor="0xffffff" textcolor="0x000000" background="1" border="1" width="180" height="20" textalpha="1" borderradius="1"/>
+      <polystyle mode="0" backgroundalpha="0.25098" borderalpha="1" bordercolor="0x0000ff" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot skinid="ht_node" target="" tilt="-18.76" title="Куртяево" id="Point01" url="{node6}" pan="-47.24" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-7.07" title="" id="Point02" url="images/mZtxttgCluqe7smbvlyHeumsbEqS8iyjra9tegMMS5MlCUqf2CKVgFNAYp_HMwgy0arU8oghMCKQI-XSmUnnvUgX.jpg" pan="-277.6" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-8.06" title="" id="Point03" url="images/B-OYmd2BucfbqvlIAi8Zni1-TZnhIr6m2rIXYelC_lxrxBtEERDmw1BkAXsMOQWlIoaFtnAZO3YBcQno8RhD0tJ0.jpg" pan="-253.92" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-14.06" title="" id="Point04" url="images/l6_C4EgAaYgqMZNQ0OZbonyjr457Ceo2GZ_EjGtjlm5Rm0LrvMlhWE2TNW0ORRGfzyXSoOKaPsR3NC1DXIh259I9.jpg" pan="-239.46" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-1.69" title="" id="Point05" url="images/iFWPDDzjXMoBN4ey2FJggUUH58pSRSKT3-c_vRJipqZxnW5qNS32qNEiMTVKLfwCMipBjsIks_JQTebohr_q2IfJ.jpg" pan="-239.24" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-8.05" title="" id="Point06" url="images/Ugx7GZiFwQOjC0mW_hGebutsJpidQda1100JVrfqmm0S7OWfFhgKI5weAuOAUsGXKL1O24Z9EKaPt6wVdgZX7L7u.jpg" pan="-300.51" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-6.14" title="" id="Point07" url="images/xlkx5oVorZiVj2OS8dHc5I2GjVqnmPjZXEA_dlOGVMSg-Mzs36-GMo4FE7X0YvhomrmFipSJPpt59gJkZGUxg06G.jpg" pan="-339.86" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.58" title="" id="Point08" url="images/8j06iFf-hxCsgBWteQ9SFvJ16lnhUeMJk-tCd0RB-4RhX6ShA9lSQALUexo1RlPmuK2CIbZdeVxGDpMbaFcmw095.jpg" pan="-11.77" description=""/>
+      <hotspot skinid="ht_image" target="" tilt="-5.19" title="" id="Point09" url="images/HsbXSQ1zR4wslwCy1AWY-cj2-SNXLe5MhBR7BD1pXu6HgDLzVqbuU7X1YaytQUhLJ7XC53_7qMcMlIYTOlf79oC2 (1).jpg" pan="-27.19" description=""/>
+    </hotspots>
+    <media/>
+    <transition enabled="1" zoomin="0" type="crossdissolve" blendtime="1" zoomout="0" softedge="0" zoomoutpause="1" zoomspeed="2" zoomafteroutfov="20" zoomfov="20" zoomafterinfov="90" blendcolor="0x000000"/>
+    <animation useinautorotation="0" animsequence="Animation01" syncanimationwithvideo="0"/>
+    <control lockedkeyboardzoom="0" speedwheel="1" lockedmouse="0" contextfullscreen="1" lockedkeyboard="0" rubberband="0" dblclickfullscreen="0" contextprojections="0" sensitivity="8" hideabout="0" invertcontrol="1" simulatemass="1" invertwheel="0" lockedwheel="0"/>
+  </panorama>
+  <masternode>
+    <userdata comment="" heading="0" author="" copyright="" longitude="" title="" datetime="" info="" latitude="" customnodeid="" description="" source="" tags="" nodeid="master"/>
+  </masternode>
+</tour>
